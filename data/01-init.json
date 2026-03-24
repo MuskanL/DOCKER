@@ -1,0 +1,49 @@
+[
+  {
+    "httpRequest": {
+      "method": "GET",
+      "path": "/hello"
+    },
+    "httpResponse": {
+      "statusCode": 200,
+      "headers": {
+        "Content-Type": ["application/json"]
+      },
+      "body": {
+        "message": "Hello from MockServer"
+      }
+    }
+  },
+
+  {
+    "httpRequest": {
+      "method": "POST",
+      "path": "/login",
+      "body": {
+        "type": "JSON",
+        "json": {
+          "username": "admin",
+          "password": "1234"
+        }
+      }
+    },
+    "httpResponse": {
+      "statusCode": 200,
+      "body": {
+        "status": "success",
+        "token": "mock-token-123"
+      }
+    }
+  },
+
+  {
+    "httpRequest": {
+      "method": "GET",
+      "path": "/error"
+    },
+    "httpResponse": {
+      "statusCode": 500,
+      "body": "Internal Server Error (Mocked)"
+    }
+  }
+]
